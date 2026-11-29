@@ -1,11 +1,24 @@
 {
-  "generatedAt": 1795961672753,
+  "generatedAt": 1795995010079,
   "previousCount": 2982,
-  "count": 2982,
-  "addedTotal": 0,
-  "removedTotal": 0,
+  "count": 2983,
+  "addedTotal": 6,
+  "removedTotal": 5,
   "movedTotal": 0,
-  "added": [],
-  "removed": [],
+  "added": [
+    {"address": "臺南市麻豆區市道173線紀安國小前", "source": "npa", "lat": 23.151213, "lon": 120.238106},
+    {"address": "臺南市南化區臺3線388K處", "source": "npa", "lat": 23.013083, "lon": 120.47022},
+    {"address": "臺南市仁德區二仁路台1線341.85K", "source": "npa", "lat": 22.939863, "lon": 120.2212},
+    {"address": "臺南市龍崎區182市道28.5公里", "source": "npa", "lat": 22.929552, "lon": 120.42066},
+    {"address": "臺南市安南區北安路4段548巷近長和街口", "source": "npa", "lat": 23.067614, "lon": 120.21477},
+    {"address": "埔里鎮、魚池鄉臺21線51.1K至53.9K", "source": "nt-avg", "lat": 23.94172, "lon": 120.929131}
+  ],
+  "removed": [
+    {"address": "臺南市麻豆區市道173線紀安國小前路口", "source": "npa", "lat": 23.151213, "lon": 120.238106},
+    {"address": "臺南市南化區臺3線388公里處", "source": "npa", "lat": 23.013083, "lon": 120.47022},
+    {"address": "臺南市仁德區二仁路臺1線341.85公里", "source": "npa", "lat": 22.939863, "lon": 120.2212},
+    {"address": "臺南市龍崎區市道182線28.5公里", "source": "npa", "lat": 22.929552, "lon": 120.42066},
+    {"address": "臺南市安南區北安路4段548巷-近長和街口", "source": "npa", "lat": 23.067614, "lon": 120.21477}
+  ],
   "moved": []
 }
